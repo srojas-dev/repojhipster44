@@ -1,0 +1,30 @@
+{
+  "generator-jhipster": {
+    "applicationType": "microservice",
+    "authManagement": false,
+    "authType": "oauth2",
+    "authenticationType": "oauth2",
+    "baseName": "asdasd",
+    "clientFramework": "angular",
+    "creationTimestamp": 1770371390329,
+    "dataBaseName": "asdasd",
+    "databaseType": "mongodb",
+    "devDatabaseType": "mongodb",
+    "devServerPort": 4200,
+    "enableHibernateCache": false,
+    "enableTranslation": false,
+    "entities": [],
+    "frontFramework": "angular",
+    "internalization": false,
+    "javaPackageName": "l.l.l",
+    "jhipsterVersion": "8.1.0",
+    "jwtSecretKey": "NGViZjM0MTgwOGFlNWY5OTFhNmZjNTVkYTVmZjY3NDcyNTIxODc2YmFjNzhjODEzMTkyOTlmNjQ0MWM4M2I3MTQ0NGU1NTZkMzhlZWMxZTRkOWY1MzQ2NDM4NmIwNTVmYTA3ZDhhNjgzNGNhMDQzMzEyY2M4NTM2NjNlMjJhMGY=",
+    "languages": [
+      "es"
+    ],
+    "nativeLanguage": "es",
+    "packageName": "l.l.l",
+    "prodDatabaseType": "mongodb",
+    "skipUserManagement": true
+  }
+}
